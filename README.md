@@ -38,8 +38,8 @@ Compreender os **fundamentos da lógica de programação**, aprendendo a planeja
 ---
 
 ## 🛠️ Tecnologias Utilizadas
-- 🐍 **Python**  
 - ☕ **Java**  
+- 🐍 **Python**  
 - 💻 **C**
 
 ---
@@ -58,7 +58,7 @@ A base sólida em lógica e algoritmos é o que permite compreender e evoluir em
 
 📫 **Conecte-se comigo!**  
 Se quiser trocar ideias sobre programação ou projetos, será um prazer conversar.  
-👉 [Seu LinkedIn](www.linkedin.com/in/vitordutramelo)  
+👉 [My LinkedIn](www.linkedin.com/in/vitordutramelo)  
 
 ---
 
